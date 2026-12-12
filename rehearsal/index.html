@@ -954,6 +954,7 @@ html, body, #canvas { overscroll-behavior: none; }
 <script id="wnb-goatcounter" data-goatcounter="https://wheelsandbones.goatcounter.com/count">(function(){var d=document,l=location,w=window,ep=d.currentScript.getAttribute('data-goatcounter');
 function skip(){if(!w.wnbCountLocal&&/(localhost$|^127\.|^10\.|^172\.(1[6-9]|2[0-9]|3[0-1])\.|^192\.168\.|^0\.0\.0\.0$)/.test(l.hostname))return'localhost';
 if(l.protocol==='file:')return'localfile';
+if(/^\/wheels-and-bones-test(\/|$)/.test(l.pathname))return'test';
 try{if(localStorage.getItem('skipgc')==='t')return'skipgc'}catch(e){}
 return''}
 function ref(){try{return d.referrer?new URL(d.referrer).origin+'/':''}catch(e){return''}}
@@ -1237,7 +1238,7 @@ else d.addEventListener('visibilitychange',function f(){if(d.visibilityState!=='
 </script>
 <script src="wnb-engine-332bf379e9.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"wnb-engine-332bf379e9","experimentalVK":false,"fileSizes":{"wnb-engine-332bf379e9.wasm":39514754,"wnb-c79e2844ca.pck":9985720},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"mainPack":"wnb-c79e2844ca.pck"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"wnb-engine-332bf379e9","experimentalVK":false,"fileSizes":{"wnb-engine-332bf379e9.wasm":39514754,"wnb-d55419f5a5.pck":9990840},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"mainPack":"wnb-d55419f5a5.pck"};
 try { window.wnbBuild = String(GODOT_CONFIG.mainPack || GODOT_CONFIG.executable || ''); } catch (e) {}
 const GODOT_THREADS_ENABLED = false;
 // Файл движка (wnb-engine-<хэш>.js) не загрузился — старая index.html из кеша ссылается на движок, которого после
