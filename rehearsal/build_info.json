@@ -3,20 +3,20 @@
  "main": false,
  "counter": "wheelsandbones",
  "engine": "wnb-engine-332bf379e9",
- "pack": "wnb-f6a325f7a3.pck",
- "frames_v": "9df0f735c1",
+ "pack": "wnb-4068cfe13f.pck",
+ "frames_v": "02cc1da3b3",
  "music_v": "87f103730e",
  "sizes": {
   "wasm": 39514754,
   "wasm_gz": 10114291,
   "js": 279815,
   "js_gz": 68740,
-  "pck": 10196504,
-  "pck_gz": 9060961,
-  "frames": 82898780,
+  "pck": 10196472,
+  "pck_gz": 9060816,
+  "frames": 82877776,
   "frames_n": 2536,
   "music": 3899114,
-  "first_gz": 19527990
+  "first_gz": 19527845
  },
- "time": "2026-12-13 14:14"
+ "time": "2026-12-13 17:05"
 }
